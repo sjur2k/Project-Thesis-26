@@ -1,0 +1,6 @@
+```{=latex}
+\addchap{References}
+```
+
+::: {#refs}
+:::

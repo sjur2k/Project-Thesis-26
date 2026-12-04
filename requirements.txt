@@ -1,0 +1,10 @@
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==25.0.1
+scipy==1.15.3
+matplotlib==3.10.9
+tabulate==0.10.0
+import-ipynb==0.2.1
+ipykernel==7.3.0
+jupyter==1.1.1
+quarto-cli==1.11.9

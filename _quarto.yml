@@ -1,0 +1,50 @@
+project:
+  type: book
+
+book:
+  title: "Resolver-Based Pose Estimation and Torsional Coupling in the HL-LHC IT String"
+  author: "Sjur Groven"
+  chapters:
+    - index.ipynb
+    - chapters/01_Introduction.ipynb
+    - chapters/02_Geometry_and_data.ipynb
+    - chapters/03_Rigid_model.ipynb
+    - chapters/04_Coupled_model.ipynb
+    - chapters/05_Results.ipynb
+    - chapters/06_Discussion.ipynb
+    - chapters/07_Conclusion.ipynb
+    - bib/references.qmd
+  appendices:
+    - chapters/A1_Attenuation_proof.ipynb
+
+bibliography: bib/references.bib
+csl: bib/ieee.csl
+
+link-citations: true
+link-bibliography: true
+
+format:
+  pdf:
+    keep-tex: false
+    documentclass: scrreprt
+    pdf-engine: pdflatex
+    fontfamily: lmodern
+    papersize: a4
+    fontsize: 11pt
+    geometry:
+      - margin=2.5cm
+    fig-pos: "H"
+    colorlinks: true
+    linkcolor: black
+    citecolor: blue
+    urlcolor: blue
+    classoption: [table]
+    include-in-header:
+      text: |
+        \usepackage{bm}
+        \renewcommand{\boldsymbol}{\bm}
+        \addtokomafont{disposition}{\rmfamily}
+        \addtokomafont{caption}{\small}
+        \addtokomafont{captionlabel}{\bfseries}
+        \renewcommand{\arraystretch}{1.3}
+  html: default
